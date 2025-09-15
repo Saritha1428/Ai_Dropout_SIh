@@ -1,0 +1,32 @@
+/* Attendance.css */
+.attendance-container {
+  padding: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.attendance-container h1 {
+  margin-bottom: 30px;
+  color: #333;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.attendance-chart {
+  background: white;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  height: 500px;
+}
+
+@media (max-width: 768px) {
+  .attendance-container {
+    padding: 20px;
+  }
+  
+  .attendance-chart {
+    padding: 20px;
+    height: 400px;
+  }
+}
